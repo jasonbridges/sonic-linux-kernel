@@ -1,0 +1,7 @@
+load("//build/kleaf:kernel.bzl", "kernel_build")
+
+kernel_build(
+    name = "kernel",
+    build_config = "//:build.config",
+    srcs = glob(["**"]),
+)

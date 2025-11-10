@@ -1,0 +1,3 @@
+[submodule "build/kleaf"]
+	path = build/kleaf
+	url = https://android.googlesource.com/kernel/build
